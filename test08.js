@@ -1,0 +1,21 @@
+// Function 
+// มี 4 แบบ
+// 1. no parameter, no return
+// 2. have parameter, no return
+// 3. no parameter, has return
+// 4. have parameter, has return
+
+// 1. no parameter, no return
+function funcA() {
+    console.log("Hello....");
+}
+
+function funcB() {
+    console.log("Hi....");
+}
+
+funcA();
+funcB();
+funcA();
+funcA();
+console.log('--------------------------------');
